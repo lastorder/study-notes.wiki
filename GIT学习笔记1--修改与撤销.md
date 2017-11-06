@@ -19,7 +19,6 @@ git clean -xdf      删除包括gitignore文件里面指定的文件夹和文件
 ```
 git add App.class
 git add -f App.class  #添加gitignore忽略的文件
-
 ```
 > git check-ignore -v App.class，查看该文件的过滤规则
 
