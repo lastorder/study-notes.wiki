@@ -12,6 +12,12 @@ git branch -a  #显示所有分支（包括远程分支）
 git branch -vv  #查询跟踪分支
 ```
 
+### 获取远程指定分支
+```
+git checkout -b 本地分支名 origin/远程分支名
+```
+
+
 ### 合并dev分支到master
 ```
 git checkout master    #先切换到master分支
