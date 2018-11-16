@@ -57,6 +57,7 @@ git branch --unset-upstream [branch-name]   #取消跟踪分支，默认取消�
 ```
 git push origin --delete 
 git push origin :    #效果同上
+git remote prune origin --dry-run   #检查失效的远程分支
 ```
 
 
