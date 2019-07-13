@@ -14,7 +14,7 @@ git branch -vv  #查询跟踪分支
 
 ### 获取远程指定分支
 ```
-git checkout -b 本地分支名 origin/远程分支名
+git checkout --track origin/远程分支名
 ```
 
 
